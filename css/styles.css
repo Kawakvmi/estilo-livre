@@ -1,0 +1,45 @@
+:root {
+  /* Cores do tema */
+  --brand-dark: #0f172a; /* slate-900 */
+  --brand: #0ea5e9;      /* sky-500 */
+  --brand-2: #22d3ee;    /* cyan-400 */
+}
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.navbar-brand span { color: var(--brand-2); }
+
+/* Hero */
+.hero {
+  position: relative;
+  min-height: 70vh;
+  background: url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1600&auto=format&fit=crop") center/cover no-repeat;
+  color: #fff;
+}
+.hero::before {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,.55), rgba(0,0,0,.35));
+}
+.hero-content { position: relative; z-index: 1; }
+
+/* Seções */
+section { scroll-margin-top: 80px; }
+
+/* Cartões de serviço */
+.service-card i {
+  font-size: 2rem; color: var(--brand);
+}
+
+/* Depoimentos */
+.testimonial-avatar {
+  width: 56px; height: 56px; border-radius: 50%; object-fit: cover;
+  border: 2px solid var(--brand-2);
+}
+
+/* Rodapé */
+.footer { background: var(--brand-dark); }
+.footer a { color: #e2e8f0; }
+.footer a:hover { color: var(--brand-2); }
